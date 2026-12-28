@@ -1,41 +1,65 @@
-doc "Awesome Name" {
+doc "Awesome SEO" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Websites" {
+    | - [Moz](https://moz.com/) - Offers comprehensive SEO resources, including guides, tools, and a vibrant community.
+    | - [Search Engine Land](https://searchengineland.com/) - Provides in-depth articles and news on SEO and digital marketing.
+    | - [Backlinko](https://backlinko.com/blog) - Brian Dean's blog with actionable SEO tips and strategies.
+    | - [Search Engine Journal](https://www.searchenginejournal.com/) - Publishes SEO news, guides, and expert insights.
+    | - [Ahrefs Blog](https://ahrefs.com/blog) - A treasure trove of SEO tutorials, case studies, and industry updates.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Blogs" {
+    | - [Neil Patel](https://neilpatel.com/blog/) - Neil Patel's blog covers SEO, content marketing, and online business strategies.
+    | - [SEMrush Blog](https://www.semrush.com/blog/) - Offers SEO tips, industry trends, and case studies.
+    | - [Google Webmaster Central Blog](https://webmasters.googleblog.com/) - Official blog by Google with news and insights on search and website optimization.
+    | - [Yoast SEO Blog](https://yoast.com/seo-blog/) - Covers SEO, content writing, and website optimization.
+    | - [Search Engine Watch](https://www.searchenginewatch.com/) - Publishes articles on SEO, SEM, and digital marketing news.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Courses" {
+    | - [SEO Training Course by Moz](https://moz.com/training/seo) - A comprehensive course covering SEO fundamentals, on-page and off-page optimization, and more.
+    | - [HubSpot SEO Training Course](https://academy.hubspot.com/courses/seo-training) - Free SEO course with lessons on keyword research, on-page optimization, and link building.
+    | - [Yoast SEO Academy](https://yoast.com/academy/) - Offers courses on SEO copywriting, technical SEO, and WordPress SEO.
+    | - [ClickMinded SEO Course](https://www.clickminded.com/seo-course/) - A step-by-step SEO course covering keyword research, on-page optimization, and link building.
+    | - [Coursera: Search Engine Optimization (SEO) Specialization](https://www.coursera.org/specializations/seo) - A specialization by the University of California, Davis, covering various aspects of SEO.
+  }
+
+  section "Tools" {
+    | - [Google Search Console](https://search.google.com/search-console) - Provides insights into your website's performance in Google search results and helps identify and fix issues.
+    | - [Google Analytics](https://analytics.google.com/) - Offers in-depth website traffic analysis and user behavior insights.
+    | - [Ahrefs](https://ahrefs.com/) - A comprehensive SEO toolset for keyword research, competitor analysis, and backlink analysis.
+    | - [SEMrush](https://www.semrush.com/) - Provides keyword research, competitor analysis, and site auditing tools.
+    | - [Moz Pro](https://moz.com/products/pro) - Offers a suite of SEO tools, including keyword research, link analysis, and site auditing.
+    | - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - A powerful website crawler that helps with technical SEO audits.
+  }
+
+  section "Guides and Tutorials" {
+    | - [Google's Search Engine Optimization (SEO) Starter Guide](https://support.google.com/webmasters/answer/7451184) - A comprehensive guide by Google on the basics of SEO.
+    | - [Moz Beginner's Guide to SEO](https://moz.com/beginners-guide-to-seo) - A comprehensive resource covering SEO from the ground up.
+    | - [Backlinko's SEO Copywriting Guide](https://backlinko.com/seo-copywriting) - Offers tips and strategies for writing SEO-friendly content.
+    | - [Yoast SEO Blog's WordPress SEO Guide](https://yoast.com/wordpress-seo/) - A guide specifically tailored to optimizing WordPress websites.
+    | - [Search Engine Journal's Link Building Guide](https://www.searchenginejournal.com/link-building-guide/) - A comprehensive guide to building high-quality backlinks.
+  }
+
+  section "Communities" {
+    | - [r/SEO](https://www.reddit.com/r/SEO/) - A Reddit community dedicated to SEO discussions, news, and case studies.
+    | - [Inbound.org](https://inbound.org/) - A community for marketers, with discussions and resources on SEO, content marketing, and more.
+    | - [WebmasterWorld](https://www.webmasterworld.com/) - A forum where webmasters discuss SEO, website development, and online marketing.
+    | - [Warrior Forum](https://www.warriorforum.com/) - An online community for internet marketers, with a dedicated SEO section.
+    | - [Digital Point Forums](https://www.digitalpoint.com/) - A forum for discussions on SEO, online marketing, and web development.
   }
 
   section "Contribute" {
@@ -46,16 +70,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
