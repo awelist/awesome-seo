@@ -1,23 +1,24 @@
-# Awesome SEO [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome SEO
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 ## Table of Contents
+
 - [Websites](#websites)
 - [Blogs](#blogs)
 - [Courses](#courses)
 - [Tools](#tools)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Communities](#communities)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of awesome SEO resources and tips to help you improve your website's search engine optimization.
 
 ## Websites
+
 - [Moz](https://moz.com/) - Offers comprehensive SEO resources, including guides, tools, and a vibrant community.
 - [Search Engine Land](https://searchengineland.com/) - Provides in-depth articles and news on SEO and digital marketing.
 - [Backlinko](https://backlinko.com/blog) - Brian Dean's blog with actionable SEO tips and strategies.
@@ -25,6 +26,7 @@
 - [Ahrefs Blog](https://ahrefs.com/blog) - A treasure trove of SEO tutorials, case studies, and industry updates.
 
 ## Blogs
+
 - [Neil Patel](https://neilpatel.com/blog/) - Neil Patel's blog covers SEO, content marketing, and online business strategies.
 - [SEMrush Blog](https://www.semrush.com/blog/) - Offers SEO tips, industry trends, and case studies.
 - [Google Webmaster Central Blog](https://webmasters.googleblog.com/) - Official blog by Google with news and insights on search and website optimization.
@@ -32,6 +34,7 @@
 - [Search Engine Watch](https://www.searchenginewatch.com/) - Publishes articles on SEO, SEM, and digital marketing news.
 
 ## Courses
+
 - [SEO Training Course by Moz](https://moz.com/training/seo) - A comprehensive course covering SEO fundamentals, on-page and off-page optimization, and more.
 - [HubSpot SEO Training Course](https://academy.hubspot.com/courses/seo-training) - Free SEO course with lessons on keyword research, on-page optimization, and link building.
 - [Yoast SEO Academy](https://yoast.com/academy/) - Offers courses on SEO copywriting, technical SEO, and WordPress SEO.
@@ -39,6 +42,7 @@
 - [Coursera: Search Engine Optimization (SEO) Specialization](https://www.coursera.org/specializations/seo) - A specialization by the University of California, Davis, covering various aspects of SEO.
 
 ## Tools
+
 - [Google Search Console](https://search.google.com/search-console) - Provides insights into your website's performance in Google search results and helps identify and fix issues.
 - [Google Analytics](https://analytics.google.com/) - Offers in-depth website traffic analysis and user behavior insights.
 - [Ahrefs](https://ahrefs.com/) - A comprehensive SEO toolset for keyword research, competitor analysis, and backlink analysis.
@@ -47,6 +51,7 @@
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - A powerful website crawler that helps with technical SEO audits.
 
 ## Guides and Tutorials
+
 - [Google's Search Engine Optimization (SEO) Starter Guide](https://support.google.com/webmasters/answer/7451184) - A comprehensive guide by Google on the basics of SEO.
 - [Moz Beginner's Guide to SEO](https://moz.com/beginners-guide-to-seo) - A comprehensive resource covering SEO from the ground up.
 - [Backlinko's SEO Copywriting Guide](https://backlinko.com/seo-copywriting) - Offers tips and strategies for writing SEO-friendly content.
@@ -54,6 +59,7 @@
 - [Search Engine Journal's Link Building Guide](https://www.searchenginejournal.com/link-building-guide/) - A comprehensive guide to building high-quality backlinks.
 
 ## Communities
+
 - [r/SEO](https://www.reddit.com/r/SEO/) - A Reddit community dedicated to SEO discussions, news, and case studies.
 - [Inbound.org](https://inbound.org/) - A community for marketers, with discussions and resources on SEO, content marketing, and more.
 - [WebmasterWorld](https://www.webmasterworld.com/) - A forum where webmasters discuss SEO, website development, and online marketing.
