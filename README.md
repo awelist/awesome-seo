@@ -49,6 +49,7 @@
 - [SEMrush](https://www.semrush.com/) — Provides keyword research, competitor analysis, and site auditing tools.
 - [Moz Pro](https://moz.com/products/pro) — Offers a suite of SEO tools, including keyword research, link analysis, and site auditing.
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) — A powerful website crawler that helps with technical SEO audits.
+- [QuickSummit Redirect Map Checker](https://quicksummit.net/redirect-map-checker/) – Browser-based redirect map validator that identifies chains, loops, and conflicting destinations in CSV or pasted redirect rules, with support for up to 500 rules.
 
 ## Guides and Tutorials
 
